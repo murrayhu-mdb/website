@@ -61,7 +61,7 @@ Select the following options in Spring Initializr:
 
 - Project: Maven
 - Language: Java
-- Spring Boot: Choose a compatible stable Spring Boot 3.x version.
+- Spring Boot: Choose a compatible stable version (4.0.0 is shown here).
 - Group: `com.example`
 - Artifact: `customer-app`
 - Name: `customer-app`
